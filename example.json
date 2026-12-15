@@ -1,0 +1,15 @@
+{
+  "effective": 5,
+  "known": 10,
+  "rules": [
+    {
+      "id": "plus",
+      "start": 1,
+      "end": 8,
+      "recorded": 3,
+      "superseded": 30,
+      "priority": 2,
+      "allow": true
+    }
+  ]
+}
